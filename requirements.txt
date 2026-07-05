@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+streamlit
+google-generativeai
+python-dotenv
+pypdf
+pandas
+reportlab
+requests
+python-multipart
